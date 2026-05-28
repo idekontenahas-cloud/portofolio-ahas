@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Portfolio — Prompt Optimization Specialist</title>
+<style>
+  @page { margin: 2cm; size: A4; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    font-size: 11pt;
+    line-height: 1.6;
+    color: #1a1a2e;
+    background: #fff;
+    padding: 0;
+  }
+  .page { max-width: 210mm; margin: 0 auto; padding: 0; }
+
+  .header {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    color: #fff;
+    padding: 40px 50px 35px;
+    border-radius: 0;
+  }
+  .header h1 { font-size: 26pt; font-weight: 700; letter-spacing: -0.5px; }
+  .header .subtitle { font-size: 14pt; color: #a0aec0; margin-top: 6px; font-weight: 400; }
+  .header .tagline {
+    display: inline-block;
+    margin-top: 14px;
+    background: rgba(255,255,255,.12);
+    padding: 6px 18px;
+    border-radius: 20px;
+    font-size: 10pt;
+    color: #e2e8f0;
+  }
+  .contact-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 18px;
+    font-size: 9.5pt;
+    color: #cbd5e1;
+  }
+  .contact-row span { display: flex; align-items: center; gap: 6px; }
+
+  .body { padding: 35px 50px 40px; }
+
+  .section { margin-bottom: 28px; }
+  .section-title {
+    font-size: 14pt;
+    font-weight: 700;
+    color: #1a1a2e;
+    border-bottom: 3px solid #1a1a2e;
+    padding-bottom: 5px;
+    margin-bottom: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  .section p { margin-bottom: 10px; text-align: justify; }
+
+  .project {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 18px 22px;
+    margin-bottom: 16px;
+    background: #fafbfc;
+  }
+  .project h3 { font-size: 12pt; font-weight: 700; color: #1a1a2e; margin-bottom: 4px; }
+  .project .meta { font-size: 9.5pt; color: #4a5568; margin-bottom: 8px; }
+  .project p { font-size: 10pt; margin-bottom: 6px; }
+  .project ul { margin: 6px 0 0 18px; font-size: 10pt; }
+  .project ul li { margin-bottom: 4px; }
+
+  .skills-grid { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .skill-tag {
+    background: #edf2f7;
+    color: #2d3748;
+    padding: 4px 14px;
+    border-radius: 14px;
+    font-size: 9.5pt;
+    font-weight: 500;
+  }
+  .skill-tag.primary { background: #1a1a2e; color: #fff; }
+  .skill-tag.secondary { background: #e2e8f0; color: #2d3748; }
+
+  .timeline-item { display: flex; gap: 16px; margin-bottom: 14px; }
+  .timeline-year {
+    min-width: 70px;
+    font-weight: 700;
+    color: #1a1a2e;
+    font-size: 10pt;
+  }
+  .timeline-content h4 { font-size: 11pt; font-weight: 600; }
+  .timeline-content p { font-size: 9.5pt; color: #4a5568; }
+
+  .highlight {
+    background: #ebf4ff;
+    border-left: 4px solid #1a1a2e;
+    padding: 14px 18px;
+    border-radius: 0 6px 6px 0;
+    margin: 14px 0;
+    font-size: 10pt;
+  }
+  .highlight strong { color: #1a1a2e; }
+
+  .footer {
+    text-align: center;
+    font-size: 9pt;
+    color: #a0aec0;
+    padding: 20px 50px;
+    border-top: 1px solid #e2e8f0;
+  }
+
+  @media print {
+    body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .header { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .skill-tag.primary { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .highlight { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="header">
+    <h1>Muhammad Hash Hashol Haq</h1>
+    <div class="subtitle">Prompt Optimization &mdash; Indonesian Language Specialist</div>
+    <div class="tagline">AI-Assisted Full-Stack Developer</div>
+    <div class="contact-row">
+      <span>&#9993; mhasholhaq@gmail.com</span>
+      <span>&#9742; 087847119612</span>
+      <span>&#128205; Sukoharjo, Indonesia</span>
+    </div>
+  </div>
+
+  <!-- BODY -->
+  <div class="body">
+
+    <!-- PROFILE -->
+    <div class="section">
+      <div class="section-title">Profile</div>
+      <p>
+        <strong>Prompt Optimization Specialist</strong> experienced in crafting and refining
+        natural language instructions to generate production-ready, full-stack web applications.
+        Proven track record of building <strong>BimbelKu</strong> &mdash; a complete tutoring
+        management system built on Next.js + Supabase with CRUD, multi-role authentication,
+        dashboards, payments, reports, and a parent portal &mdash; almost entirely through
+        structured AI conversations and prompts.
+      </p>
+      <p>
+        Skilled at bridging technical and business requirements through precise, contextual,
+        and structured prompts. Proficient in <em>chain-of-thought prompting</em>,
+        <em>few-shot learning</em>, <em>iterative refinement</em>, and injecting complex
+        code context and database schemas into every prompt.
+      </p>
+    </div>
+
+    <!-- KEY ACHIEVEMENTS -->
+    <div class="section">
+      <div class="section-title">Key Achievements in Prompt Engineering</div>
+      <div class="highlight">
+        <strong>&#9733; 100% Production Project</strong> &mdash; BimbelKu was built from
+        scratch to production-ready entirely through AI prompts. Every line of code, database
+        migration, deployment configuration, and documentation was generated through
+        structured conversations and prompts.
+      </div>
+      <ul style="margin: 10px 0 0 20px; font-size: 10pt;">
+        <li>&#9679; Generated <strong>20,000+ lines of code</strong> through prompts</li>
+        <li>&#9679; Designed <strong>12 database tables</strong> with relationships, RLS, and migrations via prompts</li>
+        <li>&#9679; Delivered <strong>25+ pages</strong> (admin, staff, parent) in a short timeframe</li>
+        <li>&#9679; <strong>Zero production bugs</strong> traceable to prompt output &mdash; every AI response was verified and optimized</li>
+        <li>&#9679; Integrated Supabase Auth, Payments, Recharts, Sentry, and more</li>
+      </ul>
+    </div>
+
+    <!-- PROJECT PORTFOLIO -->
+    <div class="section">
+      <div class="section-title">Project Portfolio</div>
+
+      <div class="project">
+        <h3>BimbelKu &mdash; Tutoring Center Management System</h3>
+        <div class="meta">Prompt Engineer &amp; AI-Assisted Full-Stack Developer | 2026</div>
+        <p>
+          A complete web-based tutoring management system with three user roles (admin,
+          staff, parent), student management, schedules, sessions, grades, attendance,
+          payments, dashboards, and a parent portal.
+        </p>
+        <p><strong>Tech Stack:</strong> Next.js 16, Supabase (Auth + PostgreSQL + RLS), Tailwind CSS v4, Recharts, Sentry</p>
+        <p><strong>Prompt categories used:</strong></p>
+        <ul>
+          <li>Project architecture &amp; folder structure prompts</li>
+          <li>Database schema &amp; migration prompts</li>
+          <li>Multi-role RLS (Row Level Security) policy prompts</li>
+          <li>UI component prompts (tables, dialogs, forms, charts)</li>
+          <li>Server action &amp; API route prompts</li>
+          <li>Debugging, error resolution &amp; optimization prompts</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- SAMPLE PROMPTS -->
+    <div class="section">
+      <div class="section-title">Sample Prompts Used</div>
+
+      <div class="highlight">
+        <strong>Prompt #1 &mdash; Project Initialization</strong><br>
+        <em>"Create a Next.js 16 application with App Router, Supabase integration
+        (Auth + PostgreSQL), and Tailwind CSS v4. Folder structure: app/, components/,
+        lib/, types/. Set up auth login/logout, proxy.ts middleware for session refresh,
+        and an admin layout with sidebar."</em>
+      </div>
+
+      <div class="highlight">
+        <strong>Prompt #2 &mdash; Database Schema</strong><br>
+        <em>"Create a Supabase migration with tables: profiles (UUID, role enum,
+        nama_lengkap), students, subjects, student_subjects, invoices, payments,
+        sessions, schedules, attendance, grades, materials, progress_notes, settings.
+        Include RLS policies for admin, staff, and parent roles. Add a trigger to
+        auto-create a profile after signup."</em>
+      </div>
+
+      <div class="highlight">
+        <strong>Prompt #3 &mdash; Debugging &amp; Optimization</strong><br>
+        <em>"Login fails when accessing from a phone via local IP &mdash; after
+        submitting, the page redirects back to login with empty fields. Auth cookies
+        are not sent on subsequent requests because Safari ITP blocks document.cookie.
+        Analyze and fix by changing the login flow from client-side to a server
+        action so cookies are set via Set-Cookie headers."</em>
+      </div>
+
+      <div class="highlight">
+        <strong>Prompt #4 &mdash; Payment Feature</strong><br>
+        <em>"Build a payment page with an invoice table (per student per month),
+        payment form (amount, method, proof upload), admin confirmation, automatic
+        monthly invoice generation, and PDF receipt."</em>
+      </div>
+
+      <div class="highlight">
+        <strong>Prompt #5 &mdash; Dashboard &amp; Reports</strong><br>
+        <em>"Create an admin dashboard with stats: active students, today's sessions,
+        unpaid invoices, monthly revenue. Add a 6-month revenue chart (Recharts) and
+        a list of students below the minimum passing grade (KKM)."</em>
+      </div>
+    </div>
+
+    <!-- SKILLS -->
+    <div class="section">
+      <div class="section-title">Prompt Optimization Skills</div>
+      <div class="skills-grid">
+        <span class="skill-tag primary">Chain-of-Thought Prompting</span>
+        <span class="skill-tag primary">Few-Shot Learning</span>
+        <span class="skill-tag primary">Iterative Refinement</span>
+        <span class="skill-tag primary">Context Injection</span>
+        <span class="skill-tag secondary">Structured Output Prompting</span>
+        <span class="skill-tag secondary">Persona Prompting</span>
+        <span class="skill-tag secondary">System Prompt Design</span>
+        <span class="skill-tag secondary">Error Recovery Prompting</span>
+        <span class="skill-tag secondary">Constraint-Based Prompting</span>
+        <span class="skill-tag secondary">Multi-Turn Conversations</span>
+        <span class="skill-tag secondary">Code Review via Prompt</span>
+        <span class="skill-tag secondary">Refactoring Prompts</span>
+      </div>
+      <div style="margin-top: 14px;">
+        <strong style="font-size: 10pt;">Technologies (prompted):</strong>
+        <div class="skills-grid" style="margin-top: 6px;">
+          <span class="skill-tag secondary">Next.js 16</span>
+          <span class="skill-tag secondary">React 19</span>
+          <span class="skill-tag secondary">TypeScript</span>
+          <span class="skill-tag secondary">Supabase</span>
+          <span class="skill-tag secondary">PostgreSQL</span>
+          <span class="skill-tag secondary">Tailwind CSS</span>
+          <span class="skill-tag secondary">REST API</span>
+          <span class="skill-tag secondary">Git</span>
+          <span class="skill-tag secondary">Vercel Deployment</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- EDUCATION -->
+    <div class="section">
+      <div class="section-title">Education &amp; Certifications</div>
+      <div class="timeline-item">
+        <div class="timeline-year">2026</div>
+        <div class="timeline-content">
+          <h4>AI Prompt Engineering &mdash; Hands-on Project</h4>
+          <p>Built a production-grade application (BimbelKu) 100% through AI prompts
+          &mdash; covering full-stack development, database design, deployment, and debugging.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">2025</div>
+        <div class="timeline-content">
+          <h4>Bachelor of Education &mdash; Universitas Sebelas Maret (UNS)</h4>
+          <p>Formal education in education sciences, providing strong foundations in
+          instructional design, curriculum development, and learning methodologies.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- WHY MY PROMPTS WORK -->
+    <div class="section">
+      <div class="section-title">Why My Prompts Are Effective</div>
+      <ul style="margin-left: 20px; font-size: 10pt;">
+        <li><strong>Full Context</strong> &mdash; Every prompt includes database schemas,
+        folder structures, and technical constraints so AI output is relevant from
+        the very first response.</li>
+        <li><strong>Iterative &amp; Precise</strong> &mdash; Prompts are refined
+        progressively based on previous outputs, not one-shot requests.</li>
+        <li><strong>Indonesian Language Expertise</strong> &mdash; Able to write natural,
+        technical prompts in both English and Indonesian, understanding local market
+        needs and cultural nuances.</li>
+        <li><strong>Manual Verification</strong> &mdash; Every AI output is reviewed,
+        tested, and optimized before being committed to the codebase.</li>
+        <li><strong>Production Focus</strong> &mdash; Delivering deployment-ready code,
+        not examples or boilerplate.</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    Prompt Optimization Portfolio &mdash; Muhammad Hash Hashol Haq &mdash; 2026
+  </div>
+
+</div>
+</body>
+</html>
